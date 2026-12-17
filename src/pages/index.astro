@@ -1,10 +1,11 @@
 ---
 import { getCollection } from "astro:content";
-import BaseLayout from "../layouts/BaseLayout.astro";
+
 import ProjectCard from "../components/ProjectCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 
 const projects = (await getCollection("projects")).sort(
-  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
 
 const inlineLinkClass =
@@ -17,10 +18,25 @@ const inlineLinkClass =
       Justin McBride
     </h1>
     <p class="text-neutral-700 dark:text-neutral-300 leading-relaxed">
-      Graduate student in Computer Science at BYU. I previously worked as a
-      software engineer at <a href="https://www.linkedin.com/company/qualtrics/" target="_blank" rel="noopener noreferrer" class={inlineLinkClass}>Qualtrics</a>{" "}
-      and <a href="https://www.linkedin.com/company/redo-tech/" target="_blank" rel="noopener noreferrer" class={inlineLinkClass}>Redo</a>.
-      I build software with TypeScript, Python, and Rust.
+      Graduate student in Computer Science at BYU. I previously worked as a software engineer at{" "}
+      <a
+        href="https://www.linkedin.com/company/qualtrics/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class={inlineLinkClass}
+      >
+        Qualtrics
+      </a>{" "}
+      and{" "}
+      <a
+        href="https://www.linkedin.com/company/redo-tech/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class={inlineLinkClass}
+      >
+        Redo
+      </a>
+      . I build software with TypeScript, Python, and Rust.
     </p>
   </section>
 
