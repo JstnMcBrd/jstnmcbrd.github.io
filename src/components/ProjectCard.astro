@@ -1,8 +1,8 @@
 ---
+import ExternalLinkIcon from "~icons/lucide/external-link";
 import GameJoltIcon from "~icons/simple-icons/gamejolt";
 import GithubIcon from "~icons/simple-icons/github";
 import NpmIcon from "~icons/simple-icons/npm";
-import ExternalLinkIcon from "~icons/lucide/external-link";
 
 interface Props {
   title: string;
@@ -55,15 +55,11 @@ function getIcon(href: string): typeof GithubIcon {
       </div>
     )}
   </div>
-  <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-    {description}
-  </p>
+  <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">{description}</p>
   {tags.length > 0 && (
     <ul class="mt-2 flex flex-wrap gap-2 list-none p-0 m-0">
       {tags.map((tag) => (
-        <li class="text-xs text-neutral-500 dark:text-neutral-400">
-          {tag}
-        </li>
+        <li class="text-xs text-neutral-500 dark:text-neutral-400">{tag}</li>
       ))}
     </ul>
   )}
